@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mlindstrom.weighttrack",
+      "sha256_cert_fingerprints": [
+        "65:86:47:3F:2B:83:BD:35:E7:8F:A5:4E:43:BA:0E:0F:B4:62:1B:F6:37:2E:9D:1F:B8:1E:64:ED:CA:0B:6F:39"
+      ]
+    }
+  }
+]
